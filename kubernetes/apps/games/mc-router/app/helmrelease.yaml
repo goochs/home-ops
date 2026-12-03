@@ -27,7 +27,7 @@ spec:
     image:
       pullPolicy: IfNotPresent
       repository: ghcr.io/itzg/mc-router
-      tag: 1.41.0@sha256:927b9bfb6bf8c83c7194ff79c406812176181438eae8aa7a5477d5ede1d13caa
+      tag: 1.57.2@sha256:0e9817c1692885896ba1db51dbfc8f99d566644a2fbe69ccdde43c5c4108c7c8
     services:
       minecraft:
         annotations:
