@@ -31,7 +31,7 @@ spec:
                   name: sonarr-secret
             image:
               repository: ghcr.io/home-operations/sonarr
-              tag: 5.0.0.2838@sha256:4a5b2db9e987df41bdfdf2af779460f8dca3fe402db7261cfbf167174b51eb27
+              tag: 5.0.0.3119@sha256:506a6e297130f92afc8e0cd239d8ea45b33f28bab0833825712c6b21ce76b72d
             probes:
               liveness: &probes
                 custom: true
