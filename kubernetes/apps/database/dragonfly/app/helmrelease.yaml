@@ -21,7 +21,7 @@ spec:
             command: ["/manager"]
             image:
               repository: ghcr.io/dragonflydb/operator
-              tag: v1.7.1@sha256:bc0067369a456810d00715d7292da32b82f6df491fd51d6c57f2b2b3193ab490
+              tag: v1.9.0@sha256:f8e9af77aaa4d82714eea7cf919c1ae2250eef7502b4cfd9f8a975854d2a00e5
             probes:
               liveness:
                 custom: true
