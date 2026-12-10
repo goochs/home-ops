@@ -33,7 +33,7 @@ spec:
             args: ["--auth", "none", "--user-data-dir", "/config/.vscode", "--extensions-dir", "/config/.vscode", "--port", "12321", "/config"]
             image:
               repository: ghcr.io/coder/code-server
-              tag: 4.141.0@sha256:c5cd860341103b65d2f9e9508a88e6f1b6e870746dde98ee358d229c19a73e8e
+              tag: 4.150.0@sha256:445c38bd2c00d15eaba9d75d71e017fc2ce966d163bdc04dee49a59482691098
             resources:
               limits:
                 memory: 512Mi
