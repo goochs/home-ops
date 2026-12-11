@@ -19,7 +19,7 @@ spec:
           app:
             image:
               repository: ghcr.io/home-operations/esphome
-              tag: 2026.10.1@sha256:dd94240afa9aa998239b302fbecda5b835814152e4865d7089a69b3a7e8a7453
+              tag: 2026.11.3@sha256:a0c509b26468086682fddff66a7a330a278962756ea097fc0d5905f64ac5d73f
             resources:
               limits:
                 memory: 4Gi
