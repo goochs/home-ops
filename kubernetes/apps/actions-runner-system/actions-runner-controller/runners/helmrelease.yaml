@@ -52,7 +52,7 @@ spec:
                 valueFrom:
                   fieldRef:
                     fieldPath: status.hostIP
-            image: ghcr.io/home-operations/actions-runner:2.338.2@sha256:31562a88b3adfcd22431a1d2a0cab6ca6eb0ea541923026df7ed2ec0b6e73662
+            image: ghcr.io/home-operations/actions-runner:2.339.0@sha256:65761901e0fe2f75e0bffd1f064609d81aa5441ffe9a2a154e7132e264aa8c0f
             name: runner
             volumeMounts:
               - mountPath: /var/run/secrets/talos.dev
