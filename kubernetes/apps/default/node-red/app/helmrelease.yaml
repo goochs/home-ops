@@ -24,7 +24,7 @@ spec:
                   name: node-red-secret
             image:
               repository: ghcr.io/node-red/node-red
-              tag: 4.1.17-22@sha256:0993277cef34b251b87d9c05cce6af49a4f801be8781ff4c8a1962746471f8da
+              tag: 4.1.19-22@sha256:c37468ea75278322d8ef07fda3686497d554713e1353a553ae061b8e298f7d4d
             resources:
               limits:
                 memory: 1Gi
