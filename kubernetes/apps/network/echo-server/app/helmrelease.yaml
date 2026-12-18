@@ -5,10 +5,12 @@ kind: HelmRelease
 metadata:
   name: &app echo-server
 spec:
-  chartRef:
+  chart:
     kind: OCIRepository
-    name: app-template
-    namespace: flux-system
+    spec:
+      ref:
+        tag: 5.4.0
+      url: oci://ghcr.io/bjw-s-labs/helm/app-template
   interval: 1h
   values:
     controllers:

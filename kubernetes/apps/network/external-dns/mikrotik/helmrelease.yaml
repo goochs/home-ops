@@ -5,9 +5,12 @@ kind: HelmRelease
 metadata:
   name: &app external-dns-mikrotik
 spec:
-  chartRef:
+  chart:
     kind: OCIRepository
-    name: external-dns
+    spec:
+      ref:
+        tag: 1.24.0
+      url: oci://ghcr.io/home-operations/charts-mirror/external-dns
   interval: 1h
   values:
     domainFilters:

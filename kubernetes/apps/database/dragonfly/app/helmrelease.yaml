@@ -5,10 +5,12 @@ kind: HelmRelease
 metadata:
   name: &app dragonfly-operator
 spec:
-  chartRef:
+  chart:
     kind: OCIRepository
-    name: app-template
-    namespace: flux-system
+    spec:
+      ref:
+        tag: 5.4.0
+      url: oci://ghcr.io/bjw-s-labs/helm/app-template
   interval: 1h
   values:
     controllers:
@@ -59,11 +61,11 @@ spec:
           identifier: *app
         strategy: RollingUpdate
     defaultPodOptions:
+      automountServiceAccountToken: true
       labels:
         # required for the operator to determine a primary in each deployed cluster
         # ref: https://deepwiki.com/dragonflydb/dragonfly-operator/2.2-manual-installation#namespace-resource
         control-plane: controller-manager
-      automountServiceAccountToken: true
       securityContext:
         fsGroup: 3000
         fsGroupChangePolicy: OnRootMismatch
