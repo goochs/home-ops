@@ -65,7 +65,7 @@ spec:
                   name: paperless-secret
             image:
               repository: ghcr.io/paperless-ngx/paperless-ngx
-              tag: 2.20.15@sha256:835974fc3368fc6714aa38542db7a1f0f542d03244e39b981e519aefc100f355
+              tag: 3.6.2@sha256:a184e5c52e241e0ad03d2c3ab60e656824dcb43666f67253aaafae8e77f3692e
             probes:
               liveness:
                 enabled: true
