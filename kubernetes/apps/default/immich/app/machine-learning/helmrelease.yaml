@@ -26,7 +26,7 @@ spec:
                   name: immich-configmap
             image:
               repository: ghcr.io/immich-app/immich-machine-learning
-              tag: v3.4.3-openvino@sha256:fda2cd784de031f986c23276e683a777a2f374a02d36f651baec9304ec26a63a
+              tag: v4.0.0-openvino@sha256:3dc8831f8b3ce22078011682a64a1ca31b8763158ef5d8ce5df28ed91e1e2cd9
             resources:
               claims:
                 - name: gpu
