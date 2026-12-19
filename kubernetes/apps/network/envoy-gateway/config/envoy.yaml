@@ -55,10 +55,7 @@ spec:
       external-dns.kubernetes.io/hostname: *hostname
       lbipam.cilium.io/ips: 10.0.41.60
   listeners:
-    - allowedRoutes:
-        namespaces:
-          from: Same
-      name: http
+    - name: http
       port: 80
       protocol: HTTP
     - allowedRoutes:
@@ -86,10 +83,7 @@ spec:
       external-dns.kubernetes.io/hostname: *hostname
       lbipam.cilium.io/ips: 10.0.41.61
   listeners:
-    - allowedRoutes:
-        namespaces:
-          from: Same
-      name: http
+    - name: http
       port: 80
       protocol: HTTP
     - allowedRoutes:
@@ -113,15 +107,21 @@ spec:
     - type: Brotli
     - type: Gzip
     - type: Zstd
-  connection:
-    bufferLimit: 8Mi
+  retry:
+    retryOn:
+      triggers:
+        - reset-before-request
   targetSelectors:
-    - group: gateway.networking.k8s.io
-      kind: Gateway
-  tcpKeepalive: {}
+    - kind: Gateway
+  tcpKeepalive:
+    idleTime: 60s
+    interval: 10s
+    probes: 3
   timeout:
     http:
+      connectionIdleTimeout: 4s
       requestTimeout: 0s
+      streamIdleTimeout: 1h
 ---
 # yaml-language-server: $schema=https://schemas.serek.xyz/gateway.envoyproxy.io/clienttrafficpolicy_v1alpha1.json
 apiVersion: gateway.envoyproxy.io/v1alpha1
@@ -141,12 +141,14 @@ spec:
     onInvalidMessage: TerminateStream
   http3: {}
   targetSelectors:
-    - group: gateway.networking.k8s.io
-      kind: Gateway
-  tcpKeepalive: {}
+    - kind: Gateway
+  tcpKeepalive:
+    idleTime: 60s
+    interval: 10s
+    probes: 3
   timeout:
     http:
-      requestReceivedTimeout: 0s
+      idleTimeout: 600s
   tls:
     alpnProtocols:
       - h2
