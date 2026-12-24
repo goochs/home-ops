@@ -32,7 +32,7 @@ spec:
             image:
               pullPolicy: IfNotPresent
               repository: ghcr.io/home-operations/prowlarr
-              tag: 3.2.0.5840@sha256:37a185d6b15cf51f62cad1566155a304cc530767c2c70d796cbfce44a969a8b2
+              tag: 3.2.1.5871@sha256:776145951c34644113a4df5fc4aa3754c21e9605bdae15737f124aa8bb4fb426
             resources:
               limits:
                 memory: 250Mi
