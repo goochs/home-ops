@@ -28,7 +28,7 @@ spec:
                   name: home-assistant-secret
             image:
               repository: ghcr.io/home-operations/home-assistant
-              tag: 2026.12.2@sha256:4b44c8d0d10fd26ab78c877684b4fbd63a442100cd0b824abf8af4c01ee752bf
+              tag: 2026.12.3@sha256:c9694ab581e56b1007a9eae3daad425ee2e155eb7e5ae081c4e09c69d4e3172e
             resources:
               limits:
                 memory: 4Gi
