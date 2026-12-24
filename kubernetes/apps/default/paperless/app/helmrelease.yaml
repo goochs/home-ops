@@ -88,7 +88,7 @@ spec:
           redis:
             image:
               repository: ghcr.io/valkey-io/valkey
-              tag: 9.2.2@sha256:818fea220fdbaccee35349beeaa36d8def5b6183a43cac431c34b9386e14caeb
+              tag: 9.2.2@sha256:22f273e7b88e7ff2abfac232b271e59fba00108419728a68208be93ca47cb268
             resources:
               limits:
                 memory: 128Mi
