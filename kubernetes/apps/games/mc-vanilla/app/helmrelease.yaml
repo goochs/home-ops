@@ -19,7 +19,7 @@ spec:
     fullnameOverride: *app
     image:
       repository: ghcr.io/itzg/minecraft-server
-      tag: java25@sha256:5ae0df3bc4ef4cfbc64828235b7bb42d379977a71f79194b7282784c0ac395ef
+      tag: java25@sha256:923c6be5a311d660d4f488aa859127b7f75866f33af83c50ad9eb4e9397d704a
     livenessProbe:
       initialDelaySeconds: 30
     minecraftServer:
