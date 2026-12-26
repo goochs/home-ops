@@ -7,4 +7,5 @@ namespace: games
 resources:
   - ./mc-router/ks.yaml
   - ./mc-vanilla/ks.yaml
+  - ./mc-atm/ks.yaml
   - ./namespace.yaml

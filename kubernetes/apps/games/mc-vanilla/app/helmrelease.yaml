@@ -9,7 +9,7 @@ spec:
     kind: OCIRepository
     spec:
       ref:
-        tag: 5.4.1
+        tag: 5.4.2
       url: oci://ghcr.io/itzg/minecraft-server-charts/minecraft
   interval: 1h
   values:
@@ -35,6 +35,8 @@ spec:
       pvp: true
       rcon:
         enabled: true
+        existingSecret: mc-vanilla-secret
+        secretKey: RCON_PASSWORD
       spawnProtection: 0
       type: PAPER
       version: "26.2"
@@ -61,8 +63,3 @@ spec:
       mc-router.itzg.me/externalServerName: vanilla.serek.xyz
     startupProbe:
       enabled: true
-  valuesFrom:
-    - kind: Secret
-      name: mc-vanilla-secret
-      targetPath: minecraftServer.rcon.password
-      valuesKey: RCON_PASSWORD

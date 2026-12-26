@@ -20,6 +20,6 @@ spec:
     services:
       minecraft:
         annotations:
-          external-dns.kubernetes.io/hostname: vanilla.serek.xyz
+          external-dns.kubernetes.io/hostname: vanilla.serek.xyz,atm.serek.xyz
           lbipam.cilium.io/ips: 10.0.41.71
         type: LoadBalancer
