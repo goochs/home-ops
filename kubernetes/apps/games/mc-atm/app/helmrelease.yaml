@@ -39,7 +39,8 @@ spec:
         existingSecret: mc-atm-secret
         secretKey: RCON_PASSWORD
       spawnProtection: 0
-      version: "AUTO_CURSEFORGE"
+      version: "1.21.1"
+      type: "AUTO_CURSEFORGE"
       viewDistance: 12
       whitelist: "UnworldlyAlex,Kris_Bee_"
       worldSaveName: atm
