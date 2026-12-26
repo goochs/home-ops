@@ -23,6 +23,9 @@ spec:
       initialDelaySeconds: 30
     minecraftServer:
       autoCurseForge:
+        apiKey:
+          existingSecret: mc-atm-secret
+          secretKey: CF_API_KEY
         fileId: "10433859"
         slug: all-the-mods-10
       difficulty: normal
@@ -39,8 +42,8 @@ spec:
         existingSecret: mc-atm-secret
         secretKey: RCON_PASSWORD
       spawnProtection: 0
-      version: "1.21.1"
       type: "AUTO_CURSEFORGE"
+      version: "1.21.1"
       viewDistance: 12
       whitelist: "UnworldlyAlex,Kris_Bee_"
       worldSaveName: atm
