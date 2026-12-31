@@ -60,7 +60,7 @@ spec:
     resources:
       limits:
         cpu: 6000m
-        memory: 14Gi
+        memory: 16Gi
       requests:
         cpu: 200m
     serviceAnnotations:
