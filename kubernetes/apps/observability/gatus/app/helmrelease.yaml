@@ -63,7 +63,7 @@ spec:
               UNIQUE_FILENAMES: true
             image:
               repository: ghcr.io/home-operations/k8s-sidecar
-              tag: 2.18.0@sha256:7d2425f1ac1a9c50ea6cd8fee2cb53739fa56f8e83aec55e699366a2432c108a
+              tag: 2.20.1@sha256:1dfc6b9b877eea93cb5c5a4d19de5aa81cff684f621cd8798efe22a692416cbf
             probes:
               liveness: &initprobes
                 custom: true
