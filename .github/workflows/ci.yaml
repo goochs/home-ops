@@ -35,7 +35,6 @@ jobs:
       - name: Setup Mise
         uses: jdx/mise-action@52c224d3fd1306f28093070a2459b5ad26d3fcf7 # v5.8.0
         with:
-          log_level: debug
           cache: false
           install: false
 

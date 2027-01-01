@@ -22,7 +22,7 @@ SOPS_AGE_KEY_FILE = "{{config_root}}/age.key"
 KUBERNETES_DIR = "{{config_root}}/kubernetes"
 TALOSCONFIG = "{{config_root}}/talos/clusterconfig/talosconfig"
 RESTIC_PASSWORD_FILE = "{{config_root}}/resticpass"
-GITHUB_TOKEN = "{{ exec(command='gh auth token') }}"
+GITHUB_TOKEN = "{% if get_env(name='GITHUB_ACTIONS', default='') != 'true' %}{{ exec(command='gh auth token') | trim }}{% endif %}"
 _.file = ".secret.env"
 
 [settings]
