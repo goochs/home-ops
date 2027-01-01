@@ -25,7 +25,7 @@ spec:
               TZ: America/New_York
             image:
               repository: ghcr.io/akpw/mktxp
-              tag: 2.1.1@sha256:41217cbd0acd6915bb5a86db1795e45baff74a68b1742fdae0c6ac4bc2ad5935
+              tag: 2.2.0@sha256:6a6e060423023a219b850fb0bafd59be7ed8c691c6f9038c883548a2bd32f861
             resources:
               limits:
                 memory: 512Mi
