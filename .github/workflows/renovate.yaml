@@ -42,7 +42,6 @@ jobs:
           permission-contents: write
           permission-vulnerability-alerts: read
           permission-issues: write
-          permission-merge-queues: write
           permission-metadata: read
           permission-pull-requests: write
           permission-workflows: write
