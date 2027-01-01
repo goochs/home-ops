@@ -18,7 +18,7 @@ spec:
         parameters: &parameters
           barmanObjectName: nas
           serverName: *name
-  imageName: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie@sha256:2efbdaf872fcf7107ff3c63198649b40494f1e8306a07901fa84b65230811676
+  imageName: ghcr.io/cloudnative-pg/postgresql:18.7-system-trixie@sha256:812662b52c6213989de200c67ee5937d34776238bb88b779cca90bc41d49d2a9
   instances: 3
   managed:
     roles:
