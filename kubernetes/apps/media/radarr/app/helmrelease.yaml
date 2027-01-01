@@ -33,7 +33,7 @@ spec:
                   name: radarr-secret
             image:
               repository: ghcr.io/home-operations/radarr
-              tag: 7.1.1.11035@sha256:0dec844c86f54a25de4b3608db83fde18d1c975ccf0234bf9eb3c07d9c686b05
+              tag: 7.2.0.11156@sha256:456e682cfa71d1321a74255fa2972b0e1fe12253d09b7bc1d9864419a5f2987c
             probes:
               liveness: &probes
                 custom: true
