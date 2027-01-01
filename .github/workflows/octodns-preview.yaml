@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   octodns-lint:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -31,7 +31,7 @@ jobs:
         run: |
           uv run octodns-validate --config-file=./octodns/config.yaml --all
   octodns-preview:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     permissions:
       pull-requests: write
     steps:
@@ -45,7 +45,7 @@ jobs:
       - name: Install the project
         run: uv sync --extra octodns
       - name: Load secret
-        uses: 1password/load-secrets-action@55bb48c218ea7595f76ba4566718d9d09d9ab9c8 # v5.0.2
+        uses: 1password/load-secrets-action@55bb48c218ea7595f76ba4566718d9d09d9ab9c8 # v5.0.2 # zizmor: ignore[unpinned-tools]
         with:
           export-env: true
         env:
