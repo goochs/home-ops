@@ -9,6 +9,9 @@ on:
       - octodns/**
       - .github/workflows/octodns*.yaml
 
+permissions:
+  contents: read
+
 jobs:
   octodns-lint:
     runs-on: ubuntu-latest
