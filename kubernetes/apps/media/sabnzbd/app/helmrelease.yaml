@@ -25,7 +25,7 @@ spec:
               TZ: America/New_York
             image:
               repository: ghcr.io/home-operations/sabnzbd
-              tag: 5.2.0@sha256:e83bda5a530d9332c93722862016cbdb8eeada5f9f9b68b1f6592bf9b0b67327
+              tag: 5.2.1@sha256:301a109843f0fd9798a04ca331577f4ab24c0607a8bdac7873fa2707c196e830
             # probes:
             #   liveness: &probes
             #     custom: true
